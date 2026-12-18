@@ -1,11 +1,11 @@
 {
-  "name": "Minha Ficha 2",
+  "name": "ONE SHOT",
   "version": "1.0",
   "manifest_version": 1,
   "action": {
-    "title": "Minha Ficha 2",
-    "icon": "/ficha2/icon.svg",
-    "popover": "/ficha2/index.html",
+    "title": "ONE SHOT",
+    "icon": "/oneshot/icon.svg",
+    "popover": "/oneshot/index.html",
     "width": 440,
     "height": 620
   }
